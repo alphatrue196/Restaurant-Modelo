@@ -18,11 +18,24 @@ __pycache__/
 Thumbs.db
 desktop.ini
 
-# App database & local receipts (optional retention)
+# App database & local receipts
+*.db
+*.sqlite
 *.sqlite3
 *.log
 
 # PyInstaller build artifacts
 build/
+dist/
 *.spec
 
+# Generated application files
+assets/receipts/
+assets/exports/
+
+
+*.db
+*.sqlite
+dist/
+assets/receipts/
+assets/exports/
