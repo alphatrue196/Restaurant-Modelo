@@ -1,0 +1,42 @@
+==========================================
+    POLLERÍA & RESTAURANTE EL BRASERO     
+         EL SABOR DEL BUEN FUEGO          
+           RUC: 20601894210               
+     AV. LOS CONQUISTADORES 450 - LIMA    
+==========================================
+   *** CORTE DE CAJA / CIERRE Z ***       
+==========================================
+CORTE N°    : CZ-000004
+FECHA/HORA  : 2026-10-26 22:39:43
+CAJERO(A)   : Renato Cajero
+TURNO       : TURNO DIARIO
+------------------------------------------
+RESUMEN DE COMPROBANTES EMITIDOS:
+  Boletas Electrónicas :     1
+  Facturas Electrónicas:     0
+  Tickets de Venta     :     0
+  TOTAL COMPROBANTES   :     1
+------------------------------------------
+DESGLOSE POR FORMA DE PAGO:
+  Efectivo en Sistema  : S/      62.00
+  Tarjetas Débito/Créd.: S/       0.00
+  Yape                 : S/       0.00
+  Plin                 : S/       0.00
+  Otros / Transferencia: S/       0.00
+==========================================
+  VENTA TOTAL COBRADA  : S/      62.00
+==========================================
+ARQUEO Y CUADRE DE CAJA:
+  Efectivo Esperado    : S/      62.00
+  Efectivo Real Gaveta : S/      62.00
+  Diferencia / Balance : S/       0.00 (CUADRADO)
+------------------------------------------
+
+_____________________    _____________________
+   Firma Cajero(a)          Firma Administrador
+
+==========================================
+  Comprobante generado automáticamente con
+   Sistema Gourmet El Brasero Criollo     
+==========================================
+

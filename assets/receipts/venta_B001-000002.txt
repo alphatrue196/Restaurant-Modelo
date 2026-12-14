@@ -1,0 +1,34 @@
+==========================================
+    POLLERÍA & RESTAURANTE EL BRASERO     
+         EL SABOR DEL BUEN FUEGO           
+           RUC: 20601894210                
+     AV. LOS CONQUISTADORES 450 - LIMA    
+           TELÉFONO: (01) 480-2026         
+==========================================
+BOLETA ELECTRÓNICA: B001-000002
+FECHA/HORA : 2026-10-26 18:56:33
+MESA       : Mesa 01
+CAJERO(A)  : Administrador General
+ORDEN REF. : PED-20261026-185239
+------------------------------------------
+CANT  DESCRIPCIÓN           P.UNIT    TOTAL
+------------------------------------------
+1     Ensalada Rústica Pa    12.00    12.00
+------------------------------------------
+OP. GRAVADA (NETO):        S/       9.84
+I.G.V. (18%):              S/       2.16
+==========================================
+TOTAL A PAGAR:             S/      12.00
+==========================================
+FORMA DE PAGO  : TARJETA
+------------------------------------------
+        [ CÓDIGO QR SUNAT SIMULADO ]       
+             ██  ███  ███  ██              
+             ██  █ █  █ █  ██              
+             ██  ███  ███  ██              
+------------------------------------------
+     ¡GRACIAS POR SU PREFERENCIA!         
+   Comprobante electrónico emitido con     
+   Sistema Gourmet El Brasero Criollo      
+==========================================
+

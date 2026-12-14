@@ -1,0 +1,37 @@
+==========================================
+    POLLERÍA & RESTAURANTE EL BRASERO     
+         EL SABOR DEL BUEN FUEGO           
+           RUC: 20601894210                
+     AV. LOS CONQUISTADORES 450 - LIMA    
+           TELÉFONO: (01) 480-2026         
+==========================================
+BOLETA ELECTRÓNICA: B001-000001
+FECHA/HORA : 2026-10-26 18:22:50
+MESA       : Mesa 01
+CAJERO(A)  : Renato Cajero
+ORDEN REF. : PED-20261026-182250
+------------------------------------------
+CANT  DESCRIPCIÓN           P.UNIT    TOTAL
+------------------------------------------
+2     1/4 Pollo a la Bras    22.00    44.00
+1     Jarra de Chicha Mor    18.00    18.00
+------------------------------------------
+OP. GRAVADA (NETO):        S/      50.84
+I.G.V. (18%):              S/      11.16
+==========================================
+TOTAL A PAGAR:             S/      62.00
+==========================================
+FORMA DE PAGO  : EFECTIVO
+MONTO RECIBIDO : S/     100.00
+VUELTO         : S/      38.00
+------------------------------------------
+        [ CÓDIGO QR SUNAT SIMULADO ]       
+             ██  ███  ███  ██              
+             ██  █ █  █ █  ██              
+             ██  ███  ███  ██              
+------------------------------------------
+     ¡GRACIAS POR SU PREFERENCIA!         
+   Comprobante electrónico emitido con     
+   Sistema Gourmet El Brasero Criollo      
+==========================================
+

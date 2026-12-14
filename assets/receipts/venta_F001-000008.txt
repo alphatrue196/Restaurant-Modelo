@@ -1,0 +1,35 @@
+==========================================
+    POLLERÍA & RESTAURANTE EL BRASERO     
+         EL SABOR DEL BUEN FUEGO           
+           RUC: 20601894210                
+     AV. LOS CONQUISTADORES 450 - LIMA    
+           TELÉFONO: (01) 480-2026         
+==========================================
+FACTURA ELECTRÓNICA: F001-000008
+FECHA/HORA : 2026-10-26 19:43:36
+MESA       : Mesa 01
+CAJERO(A)  : Administrador General
+ORDEN REF. : PED-20261026-194305
+------------------------------------------
+CANT  DESCRIPCIÓN           P.UNIT    TOTAL
+------------------------------------------
+1     Tequeños Brasa (8 U    18.00    18.00
+1     Tequeños Brasa (8 U    18.00    18.00
+------------------------------------------
+OP. GRAVADA (NETO):        S/      29.52
+I.G.V. (18%):              S/       6.48
+==========================================
+TOTAL A PAGAR:             S/      36.00
+==========================================
+FORMA DE PAGO  : TARJETA
+------------------------------------------
+        [ CÓDIGO QR SUNAT SIMULADO ]       
+             ██  ███  ███  ██              
+             ██  █ █  █ █  ██              
+             ██  ███  ███  ██              
+------------------------------------------
+     ¡GRACIAS POR SU PREFERENCIA!         
+   Comprobante electrónico emitido con     
+   Sistema Gourmet El Brasero Criollo      
+==========================================
+

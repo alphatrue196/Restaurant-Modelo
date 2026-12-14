@@ -1,0 +1,28 @@
+# Virtual Environment
+.venv/
+venv/
+ENV/
+env/
+
+# Python Cache & Bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyd
+
+# Operating System & IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+Thumbs.db
+desktop.ini
+
+# App database & local receipts (optional retention)
+*.sqlite3
+*.log
+
+# PyInstaller build artifacts
+build/
+*.spec
+

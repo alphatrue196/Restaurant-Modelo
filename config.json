@@ -1,0 +1,8 @@
+{
+    "app_mode": "server",
+    "server_host": "192.168.1.72",
+    "server_port": 8000,
+    "terminal_name": "TERMINAL-01",
+    "touch_friendly": true,
+    "auto_reconnect": true
+}
